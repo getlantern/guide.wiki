@@ -4,7 +4,7 @@ Submit an issue report for bugs, feature requests, or connectivity problems.
 Click the following link to submit an issue report:
 - https://lantern.io/report-issue
 
-If the link above does not , follow the steps below to navigate to the issue submission page:
+If the link above does not work, follow the steps below to navigate to the issue submission page:
 <table>
   <tr>
     <th>      
@@ -73,7 +73,7 @@ If the link above does not , follow the steps below to navigate to the issue sub
   </tr>
 </table>
 
-# Manual Submission
+# Other Issue Report Methods
 
 ## Portal
 If in-app submission is not possible, our support portal is the preferred venue for submitting structured tickets.
