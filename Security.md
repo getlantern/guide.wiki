@@ -1,3 +1,4 @@
+# Verifying a File Download
 How to validate that a client application file is authentic, even if downloaded through an untrusted network.
 
 ## Background
