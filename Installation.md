@@ -1,13 +1,13 @@
-## Desktop
+# Desktop
 All major operating systems allow for a normal installation of Lantern. Beta testers and early adopters of new releases may see a precautionary malware warning when installing. This message can be safely ignored.
 
-## iOS
+# iOS
 If Lantern is not available on your local app store, follow [these instructions](https://lantern.io/faq#use-2) to install Lantern.
 
-## Android
+# Android
 If your local Google Play Store has removed Lantern, follow the "sideloading" process outlined below.
 
-### Android 14 instructions
+## Android 14 instructions
 1. Open `Settings` from the app launcher
 2. Select `Apps`
 3. Select `Special app access`
