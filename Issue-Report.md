@@ -76,7 +76,7 @@ If the link above does not work, follow the steps below to navigate to the issue
 # Other Issue Report Methods
 
 ## Portal
-If in-app submission is not possible, our support portal is the preferred venue for submitting structured tickets.
+If in-app submission is not possible, our support portal is preferred over email because it provides structure for ticket details. Use the user's email when submitting the ticket, not your own. After submission, any additional information should be communicated in a [private note](https://support.freshdesk.com/support/solutions/articles/50000005678-collaborate-on-notes-agent-or-customer-replies-using-private-threads).
 - https://support.lantern.io/support/tickets/new
 
 ## Email
