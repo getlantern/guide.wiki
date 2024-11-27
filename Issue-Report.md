@@ -82,15 +82,15 @@ If in-app submission is not possible, our support portal is the preferred venue 
 ## Email
 If other methods are not possible, email is a reliable fallback. Any message to support@lantern.io will automatically be converted into a helpdesk ticket.
 
-### Log Retrieval
-A backup process for obtaining application logs when Lantern is completely blocked, and in-app issue submission is not possible.
+## Log Retrieval
+Because logs are an invaluable debugging resource, the following provides a backup process for obtaining application logs when Lantern is completely blocked, and in-app issue submission is not possible. These logs can be attached to [Portal](#Portal) or [Email](#Email) issue reports.
 
-#### macOS
+### macOS
 1. Open `Terminal`
 2. Type `open Library/Logs/Lantern` and press `return`
 3. Select the newest `lantern.log` file and send in an email to support@getlantern.org
 
-#### Windows
+### Windows
 1. Open File Explorer and navigate to `Windows(C:)` drive
 2. Select the `Users` folder
 3. Select the user account that installed Lantern
