@@ -1,4 +1,4 @@
-A backup process for sending logs when Lantern is completely blocked.
+A backup process for sending logs when Lantern is completely blocked, and in-app issue submission is not possible.
 
 ## macOS
 1. Open `Terminal`
