@@ -1,6 +1,6 @@
 Submit an issue report for bugs, feature requests, or connectivity problems.
 
-## Application Issue Report
+# Application Issue Report
 Click the following link to submit an issue report:
 - https://lantern.io/report-issue
 
@@ -73,19 +73,19 @@ If the link above does not , follow the steps below to navigate to the issue sub
   </tr>
 </table>
 
-## Manual Submission
+# Manual Submission
 Issue reports may also be manually submitted:
 - https://support.lantern.io/support/tickets/new
 
 ## Log Retrieval
-A backup process for sending logs when Lantern is completely blocked, and in-app issue submission is not possible.
+A backup process for sending application logs when Lantern is completely blocked, and in-app issue submission is not possible.
 
-## macOS
+### macOS
 1. Open `Terminal`
 2. Type `open Library/Logs/Lantern` and press `return`
 3. Select the newest `lantern.log` file and send in an email to support@getlantern.org
 
-## Windows
+### Windows
 1. Open File Explorer and navigate to `Windows(C:)` drive
 2. Select the `Users` folder
 3. Select the user account that installed Lantern
