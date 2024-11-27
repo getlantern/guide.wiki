@@ -16,9 +16,9 @@ If the link above does not , follow the steps below to navigate to the issue sub
   </tr>
   <tr>
     <td>      
-      <h2>
+      <h3>
         Desktop
-      </h2>
+      </h3>
       <ol>
         <li>
           go to Support          
@@ -43,9 +43,9 @@ If the link above does not , follow the steps below to navigate to the issue sub
   </tr>
   <tr>
     <td>      
-      <h2>
+      <h3>
         Android
-      </h2>
+      </h3>
       <ol>
         <li>
           go to Account          
