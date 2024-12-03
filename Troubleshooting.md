@@ -90,6 +90,11 @@ Because logs are an invaluable debugging resource, the following provides a back
 2. Type `open Library/Logs/Lantern` and press `return`
 3. Select the newest `lantern.log` file and send in an email to support@getlantern.org
 
+### Linux (Ubuntu)
+1. Open `Terminal`
+2. Type `open $HOME/.lantern/logs`
+3. Select the newest `lantern.log` file
+
 ### Windows
 1. Open File Explorer and navigate to `Windows(C:)` drive
 2. Select the `Users` folder
