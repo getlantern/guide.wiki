@@ -76,10 +76,8 @@ If the link above does not work, follow the steps below to navigate to the issue
 # Other Issue Report Methods
 
 ## Portal
-If in-app submission is not possible, our support portal is preferred over email because it provides structured ticket details. Steps include:
-1. start a ticket https://support.lantern.io/support/tickets/new
-1. provide the *user's email*, not your own
-1. [search](https://support.lantern.io/a/search/tickets) for the ticket and create a [private note](https://support.freshdesk.com/support/solutions/articles/50000005678-collaborate-on-notes-agent-or-customer-replies-using-private-threads) for any additional information
+If an application issue report cannot be submitted, our portal may be used. 
+- https://support.lantern.io
 
 ## Email
 If other methods are not possible, email is a reliable fallback. Any message to support@lantern.io will automatically be converted into a helpdesk ticket.
