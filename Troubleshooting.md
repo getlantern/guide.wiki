@@ -96,13 +96,32 @@ Because logs are an invaluable debugging resource, the following provides a back
 3. Select the newest `lantern.log` file
 
 ### Windows
-1. Open File Explorer and navigate to `Windows(C:)` drive
-2. Select the `Users` folder
-3. Select the user account that installed Lantern
-4. Select the `View` button from the ribbon menu, mouse over the `Show` option, and select `Hidden items`. You should now see a folder named `AppData`.
-5. Open the `AppData` folder, and continue to open `Roaming` > `Lantern` > `logs`
-6. Logs are contained in the text document `logs`
-7. Share this file in an email to support@getlantern.org
 
-<img width=680 src=https://github.com/user-attachments/assets/912c876c-7db2-475d-8bec-16f3bca23d20>
+<table>
+  <tr>
+    <th>      
+      steps
+    </th>
+    <th>
+      gif
+    </th>
+  </tr>
+
+  <tr>
+    <td>
+      <ol>
+        <li>Open File Explorer and navigate to <code>Windows(C:)</code> drive</li>
+        <li>Select the <code>Users</code> folder</li>
+        <li>Select the user account that installed Lantern</li>
+        <li>Select <code>View</code> button from the ribbon menu, hover over <code>Show</code>, select <code>Hidden items</code>. You should now see a folder named <code>AppData</code></li>
+        <li>Open the <code>AppData</code> folder, and continue to open <code>Roaming</code> > <code>Lantern</code> > <code>Logs</code></li>
+        <li>Logs are contained in the text document <code>Logs</code></li>
+        <li>Share this file in an email to support@lantern.io</li>
+      </ol>
+    </td>
+    <td>
+      <img width=400 src=https://github.com/user-attachments/assets/912c876c-7db2-475d-8bec-16f3bca23d20>
+    </td>
+  </tr>
+</table>
 
