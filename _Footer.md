@@ -1,1 +1,1 @@
-[webpage](https://lantern.io) | [Unbounded](https://unbounded.lantern.io) | [support](https://support.lantern.io)
+[🌐 webpage](https://lantern.io) | [🤝 Unbounded](https://unbounded.lantern.io) | [🆘 support](https://support.lantern.io)
