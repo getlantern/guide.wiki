@@ -1,1 +1,3 @@
-🌐 [webpage](https://lantern.io)  |  🤝 [Unbounded](https://unbounded.lantern.io)  |  🆘 [support](https://support.lantern.io)
+🌐 webpage | 🤝 Unbounded | 🛟 support
+---     | ---       | ---
+https://lantern.io | https://unbounded.lantern.io | https://support.lantern.io
