@@ -1,4 +1,6 @@
-User guide for Lantern
+# Lantern User Guide
+
+## Sections
 - [Downloads & Updates](https://github.com/getlantern/guide/wiki/Downloads-&-Updates)
 - [Installation](https://github.com/getlantern/guide/wiki/Installation)
 - [Security](https://github.com/getlantern/guide/wiki/Security)
