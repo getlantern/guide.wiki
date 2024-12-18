@@ -1,1 +1,6 @@
-This resource provides a soon-to-be public guide for download, installation, and troubleshooting of Lantern, in addition to some security guidelines.
+User guide for Lantern
+- [Downloads & Updates](https://github.com/getlantern/guide/wiki/Downloads-&-Updates)
+- [Installation](https://github.com/getlantern/guide/wiki/Installation)
+- [Security](https://github.com/getlantern/guide/wiki/Security)
+- [Troubleshooting](https://github.com/getlantern/guide/wiki/Security)
+
