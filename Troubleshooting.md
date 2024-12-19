@@ -38,7 +38,7 @@ If the link above does not work, follow the steps below to navigate to the issue
       </ol>
     </td>
     <td>
-      <img width=400 src="https://github.com/getlantern/customer-support/assets/110402935/a2c9c7d4-9c40-422d-b041-af57ea72c1d5">
+      <img width=400 src="https://github.com/getlantern/guide/blob/main/resources/submit-desktop.gif">
     </td>
   </tr>
   <tr>
@@ -68,7 +68,7 @@ If the link above does not work, follow the steps below to navigate to the issue
       </ol>
     </td>
     <td>
-      <img height=400 src="https://github.com/getlantern/customer-support/assets/118399718/71453b00-0a4c-4ea6-9262-ab7585eab406">
+      <img height=400 src="https://github.com/getlantern/guide/blob/main/resources/submit-mobile.gif">
     </td>
   </tr>
 </table>
@@ -120,7 +120,7 @@ Because logs are an invaluable debugging resource, the following provides a back
       </ol>
     </td>
     <td>
-      <img width=400 src=https://github.com/user-attachments/assets/912c876c-7db2-475d-8bec-16f3bca23d20>
+      <img width=400 src="https://github.com/getlantern/guide/blob/main/resources/logs-windows.gif">
     </td>
   </tr>
 </table>
