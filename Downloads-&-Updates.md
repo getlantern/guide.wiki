@@ -33,4 +33,6 @@ If an update cannot be completed in the application, follow the [Downloads](#Dow
 3. select `Settings`
 4. version number is listed on bottom of the screen
 
+![version](https://github.com/user-attachments/assets/4f94480c-139c-48d1-9cd6-d1643b19a8d0)
+
 Check our [release notes](https://github.com/getlantern#release-notes) to see which version is newest, and always ensure you're updated to the latest version to access the latest protocols and most effective proxies.
