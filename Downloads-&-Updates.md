@@ -1,3 +1,5 @@
+# Downloads & Updates
+
 ## Downloads
 ### GitHub
 All download files, including backups and beta releases, are available at:
