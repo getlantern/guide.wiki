@@ -43,25 +43,19 @@ Because logs are an invaluable debugging resource, the following provides a back
 3. Select the newest `lantern.log` file
 
 ### Windows
+1. Open File Explorer and navigate to <code>Windows(C:)</code> drive
+1. Select the `Users` folder
+1. Select the user account that installed Lantern
+1. Select `View` button from the ribbon menu, hover over `Show`, select `Hidden items`
+1. Navigate to the logs
+    1. `AppData`
+    1. `Roaming`
+    1. `Lantern`
+    1. `Logs`
+1. Share this file in an email to support@lantern.io
 
-<table>
-  <tr>
-    <th>      
-      steps
-    </th>
-  </tr>
+### iOS
+iOS security settings do not permit user access to app data.
 
-  <tr>
-    <td>
-      <ol>
-        <li>Open File Explorer and navigate to <code>Windows(C:)</code> drive</li>
-        <li>Select the <code>Users</code> folder</li>
-        <li>Select the user account that installed Lantern</li>
-        <li>Select <code>View</code> button from the ribbon menu, hover over <code>Show</code>, select <code>Hidden items</code>. You should now see a folder named <code>AppData</code></li>
-        <li>Open the <code>AppData</code> folder, and continue to open <code>Roaming</code> > <code>Lantern</code> > <code>Logs</code></li>
-        <li>Logs are contained in the text document <code>Logs</code></li>
-        <li>Share this file in an email to support@lantern.io</li>
-      </ol>
-    </td>
-  </tr>
-</table>
+### Android
+Android security settings do not permit user access to app data.
