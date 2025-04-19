@@ -1,83 +1,30 @@
 Submit an issue report for bugs, feature requests, or connectivity problems.
 
 # Application Issue Report
-Click the following link to submit an issue report:
-- https://lantern.io/report-issue
+Submit an issue report from the app for best diagnostics:
+https://lantern.io/report-issue
 
 If the link above does not work, follow the steps below to navigate to the issue submission page:
-<table>
-  <tr>
-    <th>      
-      steps
-    </th>
-    <th>
-      gif
-    </th>
-  </tr>
-  <tr>
-    <td>      
-      <h3>
-        Desktop
-      </h3>
-      <ol>
-        <li>
-          go to Support          
-        </li>
-        <li>
-          select Report an Issue
-        </li>
-        <li>
-          choose issue type
-        </li>
-        <li>
-          include additional details
-        </li>
-        <li>
-          hit Send Report
-        </li>
-      </ol>
-    </td>
-    <td>
-      <img width=400 src="https://github.com/getlantern/guide/blob/main/resources/submit-desktop.gif">
-    </td>
-  </tr>
-  <tr>
-    <td>      
-      <h3>
-        Android
-      </h3>
-      <ol>
-        <li>
-          go to Account          
-        </li>
-        <li>
-          select Support
-        </li>
-        <li>
-          select Report Issue
-        </li>
-        <li>
-          choose issue type
-        </li>
-        <li>
-          include additional details
-        </li>
-        <li>
-          hit Send Report
-        </li>
-      </ol>
-    </td>
-    <td>
-      <img height=400 src="https://github.com/getlantern/guide/blob/main/resources/submit-mobile.gif">
-    </td>
-  </tr>
-</table>
+## Desktop
+1. go to Support
+2. select Report an Issue
+2. choose issue type
+1. include additional details
+1. send report
+
+## Android       
+1. go to Account
+1. select Support
+1. select Report Issue
+1. choose issue type
+1. include additional details
+1. hit Send Report
 
 # Other Issue Report Methods
 
 ## Portal
-If an application issue report cannot be submitted, our portal may be used. 
-- https://support.lantern.io
+If an application issue report cannot be submitted, our portal may be used:
+https://support.lantern.io
 
 ## Email
 If other methods are not possible, email is a reliable fallback. Any message to support@lantern.io will automatically be converted into a helpdesk ticket.
@@ -102,9 +49,6 @@ Because logs are an invaluable debugging resource, the following provides a back
     <th>      
       steps
     </th>
-    <th>
-      gif
-    </th>
   </tr>
 
   <tr>
@@ -119,9 +63,5 @@ Because logs are an invaluable debugging resource, the following provides a back
         <li>Share this file in an email to support@lantern.io</li>
       </ol>
     </td>
-    <td>
-      <img width=400 src="https://github.com/getlantern/guide/blob/main/resources/logs-windows.gif">
-    </td>
   </tr>
 </table>
-
