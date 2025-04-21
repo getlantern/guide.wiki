@@ -71,4 +71,4 @@ https://www.wireshark.org/download.html
 > [!WARNING]
 > Packet capture will expose raw data for *all* traffic during the period of recording. We recommend this method only for advanced users who are able to ensure that no personal data is included in the packet capture.
 > 
-> While Lantern ensures that all data submitted to our [portal](#Portal) is kept secure and fully deleted shortly after it is closed, the best way to ensure data security is to avoid recording and transmitting personally identifying information.
+> While Lantern ensures that all data submitted to our [portal](#Portal) is kept secure and fully deleted shortly after it is closed, it's always advisable to limit the recording and transmission of personally identifying information.
