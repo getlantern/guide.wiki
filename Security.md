@@ -1,6 +1,6 @@
 # Security
 
-## Resources
+## Recommended Resources
 Your security needs may be different than others, depending on your location, your needs, and your particular threat model. Lantern recommends the following sources for understanding and identifying your particular security needs.
 
 - Consumer Reports | Security Planner (https://securityplanner.consumerreports.org/)
