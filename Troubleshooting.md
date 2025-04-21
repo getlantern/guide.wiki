@@ -1,18 +1,20 @@
+# Troubleshooting
+
 Submit an issue report for bugs, feature requests, or connectivity problems.
 
-# Application Issue Report
+## Application Issue Report
 Submit an issue report from the app for best diagnostics:
 https://lantern.io/report-issue
 
 If the link above does not work, follow the steps below to navigate to the issue submission page:
-## Desktop
+### Desktop
 1. go to Support
 2. select Report an Issue
 2. choose issue type
 1. include additional details
 1. send report
 
-## Android       
+### Android       
 1. go to Account
 1. select Support
 1. select Report Issue
@@ -20,13 +22,13 @@ If the link above does not work, follow the steps below to navigate to the issue
 1. include additional details
 1. hit Send Report
 
-# Other Issue Report Methods
+## Other Issue Report Methods
 
-## Portal
+### Portal
 If an application issue report cannot be submitted, our portal may be used:
 https://support.lantern.io
 
-## Email
+### Email
 If other methods are not possible, email is a reliable fallback. Any message to support@lantern.io will automatically be converted into a helpdesk ticket.
 
 ## Log Retrieval
@@ -59,3 +61,14 @@ iOS security settings do not permit user access to app data.
 
 ### Android
 Android security settings do not permit user access to app data.
+
+## Advanced Diagnostics
+
+Problems which are difficult to diagnose with logs may require more advanced tools like packet capture.
+
+https://www.wireshark.org/download.html
+
+> [!WARNING]
+> Packet capture will expose raw data for *all* traffic during the period of recording. We recommend this method only for advanced users who are able to ensure that no personal data is included in the packet capture.
+> 
+> While Lantern ensures that all data submitted to our [portal](#Portal) is kept secure and fully deleted shortly after it is closed, the best way to ensure data security is to avoid recording and transmitting personally identifying information.
