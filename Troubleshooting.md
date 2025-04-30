@@ -37,7 +37,7 @@ Because logs are an invaluable debugging resource, the following provides a back
 ### macOS
 1. Open `Terminal`
 2. Type `open Library/Logs/Lantern` and press `return`
-3. Select the newest `lantern.log` file and send in an email to support@getlantern.org
+3. Select the newest `lantern.log` file and send in an email to support@lantern.io
 
 ### Linux (Ubuntu)
 1. Open `Terminal`
