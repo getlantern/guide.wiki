@@ -1,6 +1,6 @@
 # Using Lantern
 
-## This page contains explanations for how to use Lantern's core features
+## Features
 
 ### Split Tunneling
 
