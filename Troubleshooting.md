@@ -80,3 +80,25 @@ Some Windows applications (like WhatsApp) may have custom proxy rules that do no
 2. Run the command `netsh winhttp reset proxy`
 3. Restart your computer
 4. Open Lantern and connect
+
+## Install Websites as Apps (desktop)
+### Firefox
+1. Install the [Progressive Web Apps for Firefox](https://addons.mozilla.org/en-US/firefox/addon/pwas-for-firefox/) extension
+2. Navigate to the desired site and click the `Install This Web App` button found in the URL bar after extension is installed
+3. Follow installation Prompts
+Official documentation can be found [here](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Installing)
+### Chrome
+1. Navigate to the desired site, and click the `More` menu on the top right of the browser
+2. Select `Cast, save, and share`, then `Install page as app`
+3. Follow the installation prompts
+Official documentation can be found [here](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DDesktop)
+### Microsoft Edge
+1. If Microsoft Edge detects that the site is eligible to be installed as an app, there will be an `App Available` icon displayed on the right side of the URL bar. 
+2. Click the icon, and select `Install`
+3. Follow installation prompts
+Official documentation can be found [here](https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps-chromium/ux)
+### Safari (macOS Sonoma 14 or later)
+1. Navigate to the desired site
+2. Click the `Share` button on the Safari Toolbar, and select `Add to Dock`
+3. Follow installer prompts
+Official documentation can be found [here](https://support.apple.com/en-us/104996)
