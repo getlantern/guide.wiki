@@ -72,3 +72,11 @@ https://www.wireshark.org/download.html
 > Packet capture will expose raw data for *all* traffic during the period of recording. We recommend this method only for advanced users who are able to ensure that no personal data is included in the packet capture.
 > 
 > While Lantern ensures that all data submitted to our [portal](#Portal) is kept secure and fully deleted shortly after it is closed, it's always advisable to limit the recording and transmission of personally identifying information.
+
+## Reset Proxy Configuration
+### Windows
+Some Windows applications (like WhatsApp) may have custom proxy rules that do not route through Lantern proxies. This can be solved most easily by using the web version of the application, because Lantern proxies browser traffic by default. Another option is to reset any app-specific proxy rules:
+1. Open Command Prompt or PowerShell (right click to "Run as administrator")
+2. Run the command `netsh winhttp reset proxy`
+3. Restart your computer
+4. Open Lantern and connect
