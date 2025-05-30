@@ -7,6 +7,7 @@ Beta testers and early adopters of new releases may see a precautionary malware 
 
 ## iOS
 Downloading Lantern for iOS requires an AppleID based in an unrestricted country or region. If you currently have a valid payment method with a billing address in an unrestricted location, you may simply follow [Apple instructions](https://support.apple.com/en-us/HT201389) for updating your AppleID location to that country or region. Otherwise, it will be necessary to create an alternate AppleID:
+
 1. Setup New AppleID in Unrestricted Country or Region
 1. Sign out of iCloud (Data and funds may not transfer to the new account.)
 1. Create a new account
