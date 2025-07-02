@@ -1,7 +1,7 @@
 # Troubleshooting
 
 ## Device Linking Code Email Not Delivered
-Some email providers (`@qq.com`, `@163.com`, ...) may fail to deliver device linking codes. Try changing your account email to a known reliable provider:
+Some email providers (`@qq.com`, `@126.com`, `@163.com`, ...) may fail to deliver device linking codes. Try changing your account email to a known reliable provider:
 - Proton Mail (recommended) - a free, nonprofit, privacy focused email provider
 - [Yahoo Mail](https://account.proton.me/mail/signup?plan=free)
 - [Gmail](https://mail.google.com)
