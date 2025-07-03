@@ -4,6 +4,7 @@
 Your security needs may be different than others, depending on your location, your needs, and your particular threat model. Lantern recommends the following sources for understanding and identifying your particular security needs.
 
 - Consumer Reports | Security Planner (https://securityplanner.consumerreports.org/)
+- Miaan Digital Security Helpdesk | Assistance (https://miaan.org/projects/miaan-digital-security-helpdesk/)
 
 ## Verify a File Download
 How to validate that a client application file is authentic, even if downloaded through an untrusted network.
