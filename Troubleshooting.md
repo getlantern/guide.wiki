@@ -2,10 +2,11 @@
 
 ## Device Linking Code Email Not Delivered
 Some email providers (`@qq.com`, `@126.com`, `@163.com`, ...) may fail to deliver device linking codes. Try changing your account email to a known reliable provider:
-- Proton Mail (recommended) - a free, nonprofit, privacy focused email provider
-- [Yahoo Mail](https://account.proton.me/mail/signup?plan=free)
+- [Outlook](https://outlook.live.com/mail/about/index_en.html)
+- [iCloud Mail](https://www.icloud.com/mail)
+- [Yahoo Mail](https://mail.yahoo.com/)
 - [Gmail](https://mail.google.com)
-
+- [Proton Mail](https://account.proton.me/mail/signup?plan=free) - a free, nonprofit, privacy focused email provider. note that this service can require a vpn or proxy connection to work in China.
 ## Reset Proxy Configuration
 ### Windows
 Some Windows applications (like WhatsApp) may have custom proxy rules that do not route through Lantern proxies. This can be solved most easily by using the web version of the application, because Lantern proxies browser traffic by default. Another option is to reset any app-specific proxy rules:
