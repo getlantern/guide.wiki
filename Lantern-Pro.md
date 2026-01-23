@@ -3,8 +3,8 @@
 1. On a device not currently logged in, select the "Upgrade to Pro" button from the home screen
 2. Select the 3-dot menu icon on the top right of the screen
 3. Select the "Lantern Pro License" option
-4. Enter an email, or select the "Continue with Google" or "Continue with Apple" option if applicable (_note: If you have a pro account, simply go back to the menu and select sign in instead_)
-5. Enter the confirmation code sent to your email (_Does not apply to "Continue with Google" or "Continue with Apple" options_)
+4. Enter an email, or select the "Continue with Google" or "Continue with Apple" option if applicable (**note: If you have a pro account, simply go back to the menu and select sign in instead**)
+5. Enter the confirmation code sent to your email **(Does not apply to "Continue with Google" or "Continue with Apple" options)**
 5. Copy and paste the 25-digit Lantern Pro License code into the text box, and select "Activate Lantern Pro"
 
 ## Setting and Resetting Lantern Pro Password
