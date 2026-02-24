@@ -6,6 +6,24 @@ Your security needs may be different than others, depending on your location, yo
 - Consumer Reports | Security Planner (https://securityplanner.consumerreports.org/)
 - Miaan Digital Security Helpdesk | Assistance (https://miaan.org/projects/miaan-digital-security-helpdesk/)
 
+## Right to be Forgotten - Account Deletion
+If you would like to remove all of your personal information from our user database, please follow the following steps:
+
+#### Legacy Users (version 8.3.7 or earlier)
+Send and email with your request to support@lantern.io and we will manually remove your information from our system.
+
+#### Lantern VPN Users (version 9.0.1 or later)
+1. Open the main menu and navigate to the `Account` section.
+
+<img width="585" height="1196" alt="homeScreen" src="https://github.com/user-attachments/assets/3ee84a27-78a1-4230-a692-cb791460648a" />
+
+<img width="585" height="1196" alt="mainMenu" src="https://github.com/user-attachments/assets/18e32b00-960c-492c-84fb-cfe3f1568c15" />
+
+2. Select `Delete Account` at the bottom of the screen, enter your Lantern Pro password, and select `Confirm Deletion`
+
+<img width="585" height="1115" alt="DeleteAccount" src="https://github.com/user-attachments/assets/560ae420-0f3b-4415-ad27-eb7d839d5c4f" />
+
+
 ## Verify a File Download
 How to validate that a client application file is authentic, even if downloaded through an untrusted network.
 
