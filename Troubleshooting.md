@@ -99,6 +99,15 @@ If you can't submit an issue report from within the app, you can retrieve your l
 
 Select the newest `lantern.log` file and attach it to an email to support@lantern.io.
 
+**Advanced: VPN service log (Windows and Linux only)**
+
+On Windows and Linux, Lantern runs a separate background service that handles the VPN connection itself, and it keeps its own log apart from the main app. Support may ask for this log to diagnose connection or "no traffic" problems.
+
+- **Windows:** Open File Explorer, paste `C:\ProgramData\Lantern` into the address bar, and press Enter (this folder is hidden by default)
+- **Linux:** Open Terminal, run `xdg-open /var/log/lantern`
+
+Attach the newest `lantern.log` from that folder in addition to the log above.
+
 #### Legacy (before Version 9)
 
 - **Windows:** In File Explorer, enable hidden items (View menu), then go to `C:\Users\<username>\AppData\Roaming\Lantern\Logs`
