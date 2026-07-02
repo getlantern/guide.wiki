@@ -89,32 +89,23 @@ If other methods are not possible, email is a reliable fallback. Any message to 
 
 ### Log Retrieval
 
-Because logs are an invaluable debugging resource, the following provides a backup process for obtaining application logs when Lantern is completely blocked, and in-app issue submission is not possible. These logs can be attached to [Portal](#Portal) or [Email](#Email) issue reports.
+If you can't submit an issue report from within the app, you can retrieve your log file manually and email it to support@lantern.io. Version 9 stores logs in a new location, so use the section that matches your version.
 
-#### macOS
+#### Version 9 (current)
 
-1. Open `Terminal`
-2. Type `open Library/Logs/Lantern` and press `return`
-3. Select the newest `lantern.log` file and send in an email to support@lantern.io
+- **Windows:** Open File Explorer and go to `C:\Users\Public\Lantern\logs`
+- **macOS:** Open Terminal, run `open /Users/Shared/Lantern/Logs`
+- **Linux:** Open Terminal, run `xdg-open ~/.local/share/org.getlantern.lantern/logs`
 
-#### Linux (Ubuntu)
+Select the newest `lantern.log` file and attach it to an email to support@lantern.io.
 
-1. Open `Terminal`
-2. Type `open $HOME/.lantern/logs`
-3. Select the newest `lantern.log` file
+#### Legacy (before Version 9)
 
-#### Windows
+- **Windows:** In File Explorer, enable hidden items (View menu), then go to `C:\Users\<username>\AppData\Roaming\Lantern\Logs`
+- **macOS:** Open Terminal, run `open ~/Library/Logs/Lantern`
+- **Linux:** Open Terminal, run `xdg-open ~/.lantern/logs`
 
-1. Open File Explorer and navigate to <code>Windows(C:)</code> drive
-1. Select the `Users` folder
-1. Select the user account that installed Lantern
-1. Select `View` button from the ribbon menu, hover over `Show`, select `Hidden items`
-1. Navigate to the logs
-    1. `AppData`
-    1. `Roaming`
-    1. `Lantern`
-    1. `Logs`
-1. Share this file in an email to support@lantern.io
+Select the newest `lantern.log` file and send it to support@lantern.io.
 
 #### iOS
 
