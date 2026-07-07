@@ -89,7 +89,26 @@ If other methods are not possible, email is a reliable fallback. Any message to 
 
 ### Log Retrieval
 
-If you can't submit an issue report from within the app, you can retrieve your log file manually and email it to support@lantern.io. Version 9 stores logs in a new location, so use the section that matches your version.
+If you can't submit an issue report from within the app, you can still share your logs with support.
+
+#### Share logs from the app (all platforms)
+
+The quickest way to send your logs is directly from the app. This works on desktop and mobile, including iOS and Android:
+
+1. Open Lantern and go to **Support**.
+2. Tap **Diagnostic Logs**.
+
+![Diagnostic Logs in the Support menu](diagnostic-logs-menu.png)
+
+3. On the Diagnostic Logs screen, tap the **Share** icon in the top-right corner.
+
+![Share icon on the Diagnostic Logs screen](diagnostic-logs-share.png)
+
+4. Choose how to send the logs (for example, email them to support@lantern.io) and send.
+
+#### Retrieve the log file manually (desktop)
+
+If you'd rather attach the log file yourself, Version 9 stores logs in a new location, so use the section that matches your version.
 
 #### Version 9 (current)
 
@@ -116,13 +135,9 @@ Attach the newest `lantern.log` from that folder in addition to the log above.
 
 Select the newest `lantern.log` file and send it to support@lantern.io.
 
-#### iOS
+#### iOS and Android
 
-iOS security settings do not permit user access to app data.
-
-#### Android
-
-Android security settings do not permit user access to app data.
+Device security settings do not permit direct access to the log file. Use **Share logs from the app** above to send your logs.
 
 ### Advanced Diagnostics
 
