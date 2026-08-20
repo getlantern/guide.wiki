@@ -1,11 +1,11 @@
 # Installation
 
-## Desktop
+## Install Lantern on Desktop
 Download Lantern for Windows, MacOS, or Linux directly from [GitHub](https://github.com/getlantern).
 
 Beta testers and early adopters of new releases may see a precautionary malware warning when installing. This message can be safely ignored.
 
-## iOS
+## Install Lantern on iOS
 Downloading Lantern for iOS requires an AppleID based in an unrestricted country or region. If you currently have a valid payment method with a billing address in an unrestricted location, you may simply follow [Apple instructions](https://support.apple.com/en-us/HT201389) for updating your AppleID location to that country or region. Otherwise, it will be necessary to create an alternate AppleID:
 
 1. Setup New AppleID in Unrestricted Country or Region
@@ -19,7 +19,7 @@ For more details, see [this article from CNET](https://www.cnet.com/tech/mobile/
 > [!NOTE]
 > An address is required for “billing details,” but you may choose any public address (such as a library) in your new Country or Region to proceed. Payment method is not required.
 
-## Android
+## Install Lantern on Android
 ### Google Play Store
 Download Lantern from the [Google Play Store](https://play.google.com/store/apps/details?id=org.getlantern.lantern) for easiest installation.
 

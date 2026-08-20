@@ -1,8 +1,16 @@
 # Troubleshooting
 
-## Device Linking Code Email Not Delivered
+## Not Receiving Emails from Lantern
 
-Some email providers (`@qq.com`, `@126.com`, `@163.com`, ...) may fail to deliver device linking codes. Try changing your account email to a known reliable provider:
+This applies to any email Lantern sends: confirmation and verification codes, password resets, device linking codes, receipts, and download links.
+
+Some email providers, especially Chinese consumer providers, block or delay messages from services hosted outside mainland China. Known affected domains include `qq.com`, `163.com`, `126.com`, `yeah.net`, `sina.com`, `sina.cn`, `aliyun.com`, `sohu.com`, `tom.com`, `21cn.com`, and `foxmail.com`.
+
+If an email does not arrive:
+
+1. Check your spam or junk folder
+2. Use the resend option on the screen you are on (for example `Resend Email` on the `Confirm Email` screen)
+3. If it still does not arrive and you use one of the providers above, change your account email to a known reliable provider:
 
 - [Outlook](https://outlook.live.com/mail/about/index_en.html)
 - [iCloud Mail](https://www.icloud.com/mail)
@@ -148,4 +156,4 @@ https://www.wireshark.org/download.html
 > [!WARNING]
 > Packet capture will expose raw data for *all* traffic during the period of recording. We recommend this method only for advanced users who are able to ensure that no personal data is included in the packet capture.
 > 
-> While Lantern ensures that all data submitted to our [portal](#Portal) is kept secure and fully deleted shortly after it is closed, it's always advisable to limit the recording and transmission of personally identifying information.
+> While Lantern ensures that all data submitted to our [portal](#portal) is kept secure and fully deleted shortly after it is closed, it's always advisable to limit the recording and transmission of personally identifying information.

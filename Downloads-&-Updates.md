@@ -1,6 +1,6 @@
 # Downloads & Updates
 
-## Downloads
+## Download Lantern
 ### GitHub
 All download files, including backups and beta releases, are available at:
 https://github.com/getlantern
@@ -21,13 +21,13 @@ Send an email to any of the following email addresses to receive links to our ne
 | Russia | russiadownloads@getlantern.org, russiadownload@getlantern.org |
 | Iran | irandownloads@getlantern.org,  irandownload@getlantern.org |
 
-## Updating
+## Update Lantern
 1. open Lantern
 2. navigate to `Account`
 3. select `Settings`
 4. choose `Check for Updates`
 
-If an update cannot be completed in the application, follow the [Downloads](#Downloads) instructions to update.
+If an update cannot be completed in the application, follow the [Download Lantern](#download-lantern) instructions to update.
 
 ### Check Version
 1. open Lantern

@@ -1,6 +1,6 @@
 # Security
 
-## Recommended Resources
+## Recommended Security Resources
 Your security needs may be different than others, depending on your location, your needs, and your particular threat model. Lantern recommends the following sources for understanding and identifying your particular security needs.
 
 - Consumer Reports | Security Planner (https://securityplanner.consumerreports.org/)
@@ -8,6 +8,9 @@ Your security needs may be different than others, depending on your location, yo
 
 ## Right to be Forgotten - Account Deletion
 If you would like to remove all of your personal information from our user database, please follow the following steps:
+
+> [!WARNING]
+> Account deletion is permanent. You will lose access on all devices, and any remaining Pro subscription time will be forfeited without a refund.
 
 #### Legacy Users (version 8.3.7 or earlier)
 Send and email with your request to support@lantern.io and we will manually remove your information from our system.
@@ -22,6 +25,8 @@ Send and email with your request to support@lantern.io and we will manually remo
 2. Select `Delete Account` at the bottom of the screen, enter your Lantern Pro password, and select `Confirm Deletion`
 
 <img width="585" height="1115" alt="DeleteAccount" src="https://github.com/user-attachments/assets/560ae420-0f3b-4415-ad27-eb7d839d5c4f" />
+
+If you signed up with Google or Apple, select `Verify with Google` or `Verify with Apple` instead of entering a password, and use the same account you signed up with.
 
 
 ## Verify a File Download
