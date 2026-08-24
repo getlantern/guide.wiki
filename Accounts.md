@@ -28,9 +28,9 @@ All card purchases are auto-renewing subscriptions. Alipay purchases are one-tim
 
 On the `Add Your Email` screen you can:
 
-- **Enter an email address** - a 6-digit confirmation code is sent to your email. Enter it on the `Confirm Email` screen. If it does not arrive, check spam and select `Resend Email`. See also [Not Receiving Emails from Lantern](Troubleshooting#not-receiving-emails-from-lantern).
+- **Enter an email address** - a 6-digit confirmation code is sent to your email. Enter it on the `Confirm Email` screen. If it does not arrive, check spam and select `Resend Email`. See also [Not Receiving Emails from Lantern](https://github.com/getlantern/guide/wiki/Troubleshooting#not-receiving-emails-from-lantern).
 - **Continue with Google** or **Continue with Apple** - your account is created instantly from your Google or Apple identity. No confirmation code or password is needed. Remember which one you used: you must sign in the same way later.
-- **Continue without Email** (iOS and Google Play only) - your subscription works on this device only. A valid email address is required to use your subscription on other devices. You can add an email later; see [Add an Email to an Account Created Without One](#add-an-email-to-an-account-created-without-one).
+- **Continue without Email** (iOS and Google Play only) - your subscription works on this device only. A valid email address is required to use your subscription on other devices. You can add an email later; see [Add an Email to an Account Created Without One](https://github.com/getlantern/guide/wiki/Accounts#add-an-email-to-an-account-created-without-one).
 
 If you see a `Create Account Error` saying the sign-up went wrong, the email address may already have an account. Choose `Sign In` instead.
 
@@ -38,7 +38,7 @@ If you see a `Create Account Error` saying the sign-up went wrong, the email add
 
 On the `Choose Payment Method` screen, pick card or Alipay. Card payments are processed by Stripe, and Alipay opens a payment page in your browser.
 
-If you have paid but your subscription does not show as active right away, wait a few hours and restart Lantern. If it still does not show, see [I paid but my account is not showing Pro](#i-paid-but-my-account-is-not-showing-pro).
+If you have paid but your subscription does not show as active right away, wait a few hours and restart Lantern. If it still does not show, see [I paid but my account is not showing Pro](https://github.com/getlantern/guide/wiki/Accounts#i-paid-but-my-account-is-not-showing-pro).
 
 ### Create a Password (email sign-up only)
 
@@ -52,7 +52,7 @@ Passwords must contain at least 8 characters, including an uppercase letter, a l
    - **Continue with Google** or **Continue with Apple**
 
 > [!TIP]
-> If you signed up with Google or Apple, you do not have a Lantern password. Use the matching Google or Apple button to sign in, or select `Forgot your password?` to set a password for the first time. See [Setting and Resetting Lantern Pro Password](Lantern-Pro#setting-and-resetting-lantern-pro-password).
+> If you signed up with Google or Apple, you do not have a Lantern password. Use the matching Google or Apple button to sign in, or select `Forgot your password?` to set a password for the first time. See [Setting and Resetting Lantern Pro Password](https://github.com/getlantern/guide/wiki/Lantern-Pro#setting-and-resetting-lantern-pro-password).
 
 ## Device Limit and Removing Devices
 
@@ -116,11 +116,11 @@ Use the `Continue with Google` or `Continue with Apple` button on the sign-in sc
 
 ### I am not receiving the verification code
 
-Check your spam or junk folder, then select `Resend Email` on the `Confirm Email` screen. Some email providers block our messages entirely; see [Not Receiving Emails from Lantern](Troubleshooting#not-receiving-emails-from-lantern).
+Check your spam or junk folder, then select `Resend Email` on the `Confirm Email` screen. Some email providers block our messages entirely; see [Not Receiving Emails from Lantern](https://github.com/getlantern/guide/wiki/Troubleshooting#not-receiving-emails-from-lantern).
 
 ### I paid but my account is not showing Pro
 
-Payments can take time to be reflected. Wait a few hours, then restart Lantern. If your account still does not show Pro, contact support with your receipt; see [Report a Payment Problem](Lantern-Pro#report-a-payment-problem).
+Payments can take time to be reflected. Wait a few hours, then restart Lantern. If your account still does not show Pro, contact support with your receipt; see [Report a Payment Problem](https://github.com/getlantern/guide/wiki/Lantern-Pro#report-a-payment-problem).
 
 ### Purchase was not completed
 

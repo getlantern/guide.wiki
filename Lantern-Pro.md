@@ -20,7 +20,7 @@ With version 9, we have introduced a new login option that allows users to autho
 
 ## Report a Payment Problem
 
-If a payment went through but your account is not showing Pro, or you were charged unexpectedly, contact us through the in-app issue report ([Submit an Issue Report](Troubleshooting#submit-an-issue-report)) or by email to support@lantern.io. Including all of the following helps us find your payment quickly:
+If a payment went through but your account is not showing Pro, or you were charged unexpectedly, contact us through the in-app issue report ([Submit an Issue Report](https://github.com/getlantern/guide/wiki/Troubleshooting#submit-an-issue-report)) or by email to support@lantern.io. Including all of the following helps us find your payment quickly:
 
 - How you paid: card, Alipay, Apple App Store, or Google Play
 - The email address you used at purchase (or with Google/Apple sign-up, that account's email)
@@ -34,6 +34,6 @@ If a payment went through but your account is not showing Pro, or you were charg
 
 Our refund policy is section 4.4 of our [Terms of Service](https://lantern.io/terms#4-subscriptions-and-payments). If something is not working, contact support first so we can try to fix the problem.
 
-- **Purchased with card or Alipay:** email support@lantern.io with your receipt and the details listed in [Report a Payment Problem](#report-a-payment-problem)
+- **Purchased with card or Alipay:** email support@lantern.io with your receipt and the details listed in [Report a Payment Problem](https://github.com/getlantern/guide/wiki/Lantern-Pro#report-a-payment-problem)
 - **Purchased through the Apple App Store:** Apple processes these payments, so refunds are requested from Apple at https://reportaproblem.apple.com
 - **Purchased through Google Play:** contact support@lantern.io with your Google Play order number (starts with GPA)

@@ -14,4 +14,4 @@ Yes. Free users in **Iran, Russia, and Belarus** have unlimited data. We are abl
 
 ## How do I remove the cap everywhere else?
 
-[Lantern Pro](Lantern-Pro) removes the daily limit worldwide.
+[Lantern Pro](https://github.com/getlantern/guide/wiki/Lantern-Pro) removes the daily limit worldwide.

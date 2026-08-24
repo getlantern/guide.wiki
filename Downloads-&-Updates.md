@@ -27,7 +27,7 @@ Send an email to any of the following email addresses to receive links to our ne
 3. select `Settings`
 4. choose `Check for Updates`
 
-If an update cannot be completed in the application, follow the [Download Lantern](#download-lantern) instructions to update.
+If an update cannot be completed in the application, follow the [Download Lantern](https://github.com/getlantern/guide/wiki/Downloads-&-Updates#download-lantern) instructions to update.
 
 ### Check Version
 1. open Lantern
